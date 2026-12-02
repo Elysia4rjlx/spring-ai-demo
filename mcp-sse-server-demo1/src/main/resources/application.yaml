@@ -1,0 +1,10 @@
+server:
+  port: 9090
+spring:
+  application:
+    name: mcp-sse-server-demo1
+  ai:
+    mcp:
+      server:
+        name: user-info
+        version: 0.0.1

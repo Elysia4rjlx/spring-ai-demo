@@ -14,10 +14,17 @@
         <option value="$PROJECT_DIR$/spring-zhipu/pom.xml" />
         <option value="$PROJECT_DIR$/spring-alibaba-project/pom.xml" />
         <option value="$PROJECT_DIR$/spring-alibaba-learning/pom.xml" />
+        <option value="$PROJECT_DIR$/mcp-clinet-demo/pom.xml" />
+        <option value="$PROJECT_DIR$/mcp-stdio-server-demo/pom.xml" />
+        <option value="$PROJECT_DIR$/mcp-stdio-server-demo1/pom.xml" />
+        <option value="$PROJECT_DIR$/mcp-sse-server-demo1/pom.xml" />
+        <option value="$PROJECT_DIR$/mcp-sse-server-demo/pom.xml" />
       </list>
     </option>
     <option name="ignoredFiles">
       <set>
+        <option value="$PROJECT_DIR$/mcp-sse-server-demo/pom.xml" />
+        <option value="$PROJECT_DIR$/mcp-stdio-server-demo/pom.xml" />
         <option value="$PROJECT_DIR$/spring-alibaba-project/pom.xml" />
         <option value="$PROJECT_DIR$/spring-ollama-demo/pom.xml" />
       </set>

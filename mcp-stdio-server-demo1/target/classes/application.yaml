@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: mcp-stdio-server-demo1
+  ai:
+    mcp:
+      server:
+        name: user-info
+        version: 0.0.1
+  main:
+    web-application-type: none      # ← 关键：不启 web 服务，走 stdio
+    banner-mode: off

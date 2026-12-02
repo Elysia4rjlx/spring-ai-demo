@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "12306-mcp": {
+      "command": "npx.cmd",
+      "args": ["-y", "12306-mcp"]
+    },
+    "user-info": {
+      "command": "java",
+      "args": [
+        "-Dspring.ai.mcp.server.stdio=true",
+        "-Dlogging.pattern.console=",
+        "-jar",
+        "D:\\code\\Java\\spring-ai-learning\\spring-ai-demo\\mcp-stdio-server-demo1\\target\\mcp-stdio-server-demo-0.0.1-SNAPSHOT.jar"
+      ]
+    }
+  }
+}

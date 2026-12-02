@@ -1,0 +1,4 @@
+com\elyjah\mcpstdioserverdemo1\McpStdioServerDemo1Application.class
+com\elyjah\mcpstdioserverdemo1\service\UserService.class
+com\elyjah\mcpstdioserverdemo1\config\ToolConfig.class
+com\elyjah\mcpstdioserverdemo1\domain\UserInfo.class

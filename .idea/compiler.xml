@@ -39,8 +39,30 @@
         </processorPath>
         <module name="spring-alibaba-learning" />
       </profile>
+      <profile name="Annotation profile for mcp-client-demo" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar" />
+        </processorPath>
+        <module name="mcp-clinet-demo" />
+      </profile>
+      <profile name="Annotation profile for mcp-stdio-server-demo1" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
+        </processorPath>
+        <module name="mcp-sse-server-demo1" />
+        <module name="mcp-stdio-server-demo1" />
+      </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
+      <module name="mcp-sse-server-demo" target="21" />
+      <module name="mcp-stdio-server-demo" target="21" />
       <module name="spring-alibaba-project" target="21" />
       <module name="spring-ollama-demo" target="21" />
       <module name="spring-zhipu-demo" target="21" />
@@ -48,6 +70,11 @@
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="mcp-clinet-demo" options="-parameters" />
+      <module name="mcp-sse-server-demo" options="-parameters" />
+      <module name="mcp-sse-server-demo1" options="-parameters" />
+      <module name="mcp-stdio-server-demo" options="-parameters" />
+      <module name="mcp-stdio-server-demo1" options="-parameters" />
       <module name="spring-ai-demo" options="-parameters" />
       <module name="spring-ai-demo1" options="-parameters" />
       <module name="spring-ai-ollama" options="-parameters" />
