@@ -1,0 +1,19 @@
+server:
+  port: 9092
+spring:
+  application:
+    name: rag-demo1
+  ai:
+    dashscope:
+      api-key: ${DASHSCOPE_API_KEY}
+      embedding:
+        options:
+          model: text-embedding-v3
+          dimensions: 512
+logging:
+  pattern:
+    console: "%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
+    file: "%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
+  level:
+    #    root: debug
+    org.springframework.ai.retry.autoconfigure: error

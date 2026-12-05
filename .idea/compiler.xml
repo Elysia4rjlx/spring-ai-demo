@@ -6,6 +6,7 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
+        <module name="rag-demo1" />
         <module name="spring-ai-demo1" />
         <module name="spring-ai-demo" />
         <module name="spring-ai-ollama" />
@@ -30,15 +31,6 @@
         </processorPath>
         <module name="spring-chat-bot" />
       </profile>
-      <profile name="Annotation profile for spring-alibaba-learning" enabled="true">
-        <sourceOutputDir name="target/generated-sources/annotations" />
-        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
-        <outputRelativeToContentRoot value="true" />
-        <processorPath useClasspath="false">
-          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar" />
-        </processorPath>
-        <module name="spring-alibaba-learning" />
-      </profile>
       <profile name="Annotation profile for mcp-client-demo" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
@@ -49,13 +41,14 @@
         </processorPath>
         <module name="mcp-clinet-demo" />
       </profile>
-      <profile name="Annotation profile for mcp-stdio-server-demo1" enabled="true">
+      <profile name="Annotation profile for rag-demo1" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <processorPath useClasspath="false">
-          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar" />
         </processorPath>
+        <module name="spring-alibaba-learning" />
         <module name="mcp-sse-server-demo1" />
         <module name="mcp-stdio-server-demo1" />
       </profile>
@@ -63,6 +56,7 @@
     <bytecodeTargetLevel>
       <module name="mcp-sse-server-demo" target="21" />
       <module name="mcp-stdio-server-demo" target="21" />
+      <module name="rag-demo" target="21" />
       <module name="spring-alibaba-project" target="21" />
       <module name="spring-ollama-demo" target="21" />
       <module name="spring-zhipu-demo" target="21" />
@@ -75,6 +69,8 @@
       <module name="mcp-sse-server-demo1" options="-parameters" />
       <module name="mcp-stdio-server-demo" options="-parameters" />
       <module name="mcp-stdio-server-demo1" options="-parameters" />
+      <module name="rag-demo" options="-parameters" />
+      <module name="rag-demo1" options="-parameters" />
       <module name="spring-ai-demo" options="-parameters" />
       <module name="spring-ai-demo1" options="-parameters" />
       <module name="spring-ai-ollama" options="-parameters" />
