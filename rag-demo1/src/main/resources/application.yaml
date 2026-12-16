@@ -10,6 +10,18 @@ spring:
         options:
           model: text-embedding-v3
           dimensions: 512
+    vectorstore:
+      pinecone:
+        api-key: ${PINECONE_API_KEY}
+        index-name: pinecone-index
+#      redis:
+#        initialize-schema: true
+#        index-name: spring-ai-index
+#        prefix: "embedding:"
+#  data:
+#    redis:
+#      url: redis://localhost:7001
+
 logging:
   pattern:
     console: "%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
