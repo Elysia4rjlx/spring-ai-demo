@@ -48,9 +48,18 @@
         <processorPath useClasspath="false">
           <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar" />
         </processorPath>
-        <module name="spring-alibaba-learning" />
         <module name="mcp-sse-server-demo1" />
+        <module name="spring-alibaba-learning" />
         <module name="mcp-stdio-server-demo1" />
+      </profile>
+      <profile name="Annotation profile for agents-demo" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
+        </processorPath>
+        <module name="agents-demo" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
@@ -64,6 +73,7 @@
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="agents-demo" options="-parameters" />
       <module name="mcp-clinet-demo" options="-parameters" />
       <module name="mcp-sse-server-demo" options="-parameters" />
       <module name="mcp-sse-server-demo1" options="-parameters" />

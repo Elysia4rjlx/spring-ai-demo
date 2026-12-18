@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: agents-demo
+  ai:
+    model:
+      chat: dashscope
+
+    dashscope:
+      api-key: ${DASHSCOPE_API_KEY}
+      chat:
+        model: qwen-plus
+        max-completion-tokens: 2048
+
+
+
+logging:
+  pattern:
+    console: "%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
+    file: "%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
+  level:
+    #    root: debug
+    org.springframework.ai.retry.autoconfigure: error

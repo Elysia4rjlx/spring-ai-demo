@@ -21,6 +21,7 @@
         <option value="$PROJECT_DIR$/mcp-sse-server-demo/pom.xml" />
         <option value="$PROJECT_DIR$/rag-demo/pom.xml" />
         <option value="$PROJECT_DIR$/rag-demo1/pom.xml" />
+        <option value="$PROJECT_DIR$/agents-demo/pom.xml" />
       </list>
     </option>
     <option name="ignoredFiles">
