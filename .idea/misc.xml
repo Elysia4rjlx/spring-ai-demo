@@ -22,6 +22,8 @@
         <option value="$PROJECT_DIR$/rag-demo/pom.xml" />
         <option value="$PROJECT_DIR$/rag-demo1/pom.xml" />
         <option value="$PROJECT_DIR$/agents-demo/pom.xml" />
+        <option value="$PROJECT_DIR$/rag-chat-bot-demo/pom.xml" />
+        <option value="$PROJECT_DIR$/rag-chat-bot-demo/chat-bot-service/pom.xml" />
       </list>
     </option>
     <option name="ignoredFiles">

@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: ticket-service
+  ai:
+    mcp:
+      server:
+        name: ticket-service
+        version: 0.0.1
+        stdio: true          # STDIO 模式：通过标准输入输出通信
+  main:
+    web-application-type: none   # 不启动 Web 服务
+    banner-mode: off
+  datasource:
+    url: jdbc:mysql://127.0.0.1:3306/bit_chat_bot?characterEncoding=utf8&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: root
+    password: qwer
+    driver-class-name: com.mysql.cj.jdbc.Driver
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true
+logging:
+  pattern:
+    console: "%d{HH:mm:ss.SSS} %5p ${PID:- } --- [%15.15t] %-40.40logger{39} : %m%n%wEx"

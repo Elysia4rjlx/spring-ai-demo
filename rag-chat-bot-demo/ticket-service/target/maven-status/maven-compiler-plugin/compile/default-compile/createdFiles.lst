@@ -1,0 +1,5 @@
+com\elyjah\ticket\mapper\TicketMapper.class
+com\elyjah\ticket\config\TicketTools.class
+com\elyjah\ticket\entity\TicketInfo.class
+com\elyjah\ticket\TicketServiceApplication.class
+com\elyjah\ticket\service\TicketService.class

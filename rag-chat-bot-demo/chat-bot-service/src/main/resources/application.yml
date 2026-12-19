@@ -1,0 +1,29 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: chat-bot-service
+  ai:
+    dashscope:
+      api-key: ${DASHSCOPE_API_KEY}
+      embedding:
+        model: text-embedding-v3
+      rerank:
+        topN: 20
+    vectorstore:
+      redis:
+        initialize-schema: true      # 自动创建向量索引
+        index-name: bit-chat-bot     # 索引名
+        prefix: "rag:"               # Redis key 前缀
+  data:
+    redis:
+      client-type: jedis
+      url: redis://localhost:7001
+
+logging:
+  level:
+    org.springframework.ai.chat.client.advisor: debug
+  pattern:
+    console: "%d{HH:mm:ss.SSS} %5p ${PID:- } --- [%15.15t] %-40.40logger{39} : %m%n%wEx"
+data:
+  is-load: false
