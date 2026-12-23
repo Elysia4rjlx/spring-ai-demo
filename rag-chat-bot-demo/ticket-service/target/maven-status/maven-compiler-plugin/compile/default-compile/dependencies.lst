@@ -50,7 +50,7 @@ classpath:C:\Users\Elysia1111\.m2\repository\org\springframework\spring-core\7.1
 classpath:C:\Users\Elysia1111\.m2\repository\commons-logging\commons-logging\1.4.0\commons-logging-1.4.0.jar	75828:1796197887118
 classpath:C:\Users\Elysia1111\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar	3064:1785364862000
 classpath:C:\Users\Elysia1111\.m2\repository\org\projectlombok\lombok\1.18.48\lombok-1.18.48.jar	2055065:1788295256000
-classpath:C:\Users\Elysia1111\.m2\repository\org\mybatis\spring\boot\mybatis-spring-boot-starter\3.0.3\mybatis-spring-boot-starter-3.0.3.jar	2390:1792578299132
+classpath:C:\Users\Elysia1111\.m2\repository\org\mybatis\spring\boot\mybatis-spring-boot-starter\4.1.0\mybatis-spring-boot-starter-4.1.0.jar	3657:1797687142993
 classpath:C:\Users\Elysia1111\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\4.2.0\spring-boot-starter-jdbc-4.2.0.jar	4768:1797659535376
 classpath:C:\Users\Elysia1111\.m2\repository\org\springframework\boot\spring-boot-jdbc\4.2.0\spring-boot-jdbc-4.2.0.jar	205441:1797659535633
 classpath:C:\Users\Elysia1111\.m2\repository\org\springframework\boot\spring-boot-sql\4.2.0\spring-boot-sql-4.2.0.jar	36055:1797659535638
@@ -59,7 +59,7 @@ classpath:C:\Users\Elysia1111\.m2\repository\org\springframework\boot\spring-boo
 classpath:C:\Users\Elysia1111\.m2\repository\org\springframework\spring-tx\7.1.0\spring-tx-7.1.0.jar	293071:1797659534330
 classpath:C:\Users\Elysia1111\.m2\repository\org\springframework\spring-jdbc\7.1.0\spring-jdbc-7.1.0.jar	491425:1797659536108
 classpath:C:\Users\Elysia1111\.m2\repository\com\zaxxer\HikariCP\7.1.0\HikariCP-7.1.0.jar	172996:1797659535670
-classpath:C:\Users\Elysia1111\.m2\repository\org\mybatis\spring\boot\mybatis-spring-boot-autoconfigure\3.0.3\mybatis-spring-boot-autoconfigure-3.0.3.jar	36861:1792578299576
-classpath:C:\Users\Elysia1111\.m2\repository\org\mybatis\mybatis\3.5.14\mybatis-3.5.14.jar	1781740:1792578300066
-classpath:C:\Users\Elysia1111\.m2\repository\org\mybatis\mybatis-spring\3.0.3\mybatis-spring-3.0.3.jar	76334:1792578299698
+classpath:C:\Users\Elysia1111\.m2\repository\org\mybatis\spring\boot\mybatis-spring-boot-autoconfigure\4.1.0\mybatis-spring-boot-autoconfigure-4.1.0.jar	37287:1797687144382
+classpath:C:\Users\Elysia1111\.m2\repository\org\mybatis\mybatis\3.5.19\mybatis-3.5.19.jar	1819063:1735850262000
+classpath:C:\Users\Elysia1111\.m2\repository\org\mybatis\mybatis-spring\4.1.0\mybatis-spring-4.1.0.jar	83722:1797687146157
 classpath:C:\Users\Elysia1111\.m2\repository\org\slf4j\slf4j-api\2.0.20\slf4j-api-2.0.20.jar	70255:1790088655000

@@ -1,5 +1,5 @@
 server:
-  port: 8081
+  port: 9081
 spring:
   application:
     name: chat-bot-service
@@ -15,10 +15,29 @@ spring:
         initialize-schema: true      # 自动创建向量索引
         index-name: bit-chat-bot     # 索引名
         prefix: "rag:"               # Redis key 前缀
+    mcp:
+      client:
+        request-timeout:
+        stdio:
+          servers-configuration: classpath:/mcp/mcp-servers-config.json
   data:
     redis:
       client-type: jedis
       url: redis://localhost:7001
+    session:
+      repository:
+        jdbc:
+          initialize-schema: always   # 启动时自动建表
+  datasource:
+    url: jdbc:mysql://127.0.0.1:3306/bit_chat_bot?characterEncoding=utf8&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: root
+    password: qwer                     # ← 你的 MySQL 密码
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  sql:
+    init:
+      mode: always
+      schema-location: classpath:/sql/schema-chat-sessions.sql
+
 
 logging:
   level:

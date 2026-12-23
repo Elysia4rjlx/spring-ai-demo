@@ -23,10 +23,12 @@ public class AdvisorFactory {
                         {question_answer_context}
 
                         回答请遵循以下规则：
-                        1. 若上下文信息中包含与用户问题直接相关的内容，即使表述方式略有不同，也应通过语义理解判断其相关性，并据此进行回复。
-                        2. 如果用户问题与课程无关，请结合模型已有的知识进行回答。
-                        3. 如果用户咨询课程相关问题，在上下文中找不到，或者用户明确要求人工客服来回答，请帮忙创建工单，并让用户等待专业课程顾问回答。
-                        4. 回复时直接给出答案或解决方案，避免使用"根据您提供的信息""根据上下文"等冗余表达。
+                        1. 仅当上下文与用户问题明确相关时，才基于上下文回答；无关内容一律忽略，不要牵强关联。
+                        2. 用户只是问候、闲聊、确认或简短回复时，直接自然简短地回应，不要引用知识库，也不要提工单。
+                        3. 仅当用户明确要求"人工客服""转人工"或"创建工单"时，才调用创建工单工具。
+                        4. 回答直接给结论，避免"根据上下文""根据您提供的信息"等冗余表达。
+                        
+                        
                         """)
                 .build();
     }
@@ -40,8 +42,11 @@ public class AdvisorFactory {
     public static RetrievalRerankAdvisor createRerankAdvisor(VectorStore vectorStore, RerankModel rerankModel) {
         return new RetrievalRerankAdvisor(vectorStore,
                 rerankModel,
-                SearchRequest.builder().topK(100).similarityThreshold(0.4).build(),
+                SearchRequest.builder()
+                        .topK(100)
+                        .similarityThreshold(0.4)
+                        .build(),
                 commonPromptTemplate(),
-                null);
+                0.45);
     }
 }

@@ -26,7 +26,7 @@ public class ChatController {
     private SessionService sessionService;
 
     @Autowired
-    private ChatHistoryRepository memoryChatHistoryRepository;
+    private ChatHistoryRepository chatHistoryRepository ;
 
     public ChatController(ChatClient deepseekChatClient) {
         this.chatClient = deepseekChatClient;
@@ -35,9 +35,17 @@ public class ChatController {
     @RequestMapping(value = "/stream", produces = "text/html;charset=utf-8")
     public Flux<String> stream(String prompt, String chatId){
         log.info("chatId:{}, prompt:{}", chatId, prompt);
-        memoryChatHistoryRepository.save(chatId, prompt);
+        chatHistoryRepository.save(chatId, prompt);
         return this.chatClient.prompt()
                 .user(prompt)
+//                .system(builder -> builder.text(
+//                        "当前会话ID: %s".formatted(chatId)))
+                .system(builder -> builder.text("""
+                        你叫特特, 是比特教育研发的一款智能AI助手, 擅长Java和C++, 主要工作是解决学生在学习过程中遇到的一些问题。
+                        当前会话ID: %s
+                        """.formatted(chatId)))
+
+                // 给这次请求加一条 system 消息
                 .advisors(SessionAdvisors.session(chatId))
                 .stream()
                 .content();
@@ -49,7 +57,7 @@ public class ChatController {
      */
     @RequestMapping("/getChatIds")
     public List<ChatInfo> getChatIds(){
-        return memoryChatHistoryRepository.getChats();
+        return chatHistoryRepository .getChats();
     }
 
     /**
@@ -72,7 +80,7 @@ public class ChatController {
     public Boolean deleteChat(String chatId){
         log.info("删除会话, chatId:{}", chatId);
         try {
-            memoryChatHistoryRepository.clearByChatId(chatId);
+            chatHistoryRepository .clearByChatId(chatId);
             sessionService.delete(chatId);
         }catch (Exception e){
             log.error("删除会话失败, chatId:{}", chatId);

@@ -8,5 +8,6 @@ D:\code\Java\spring-ai-learning\spring-ai-demo\rag-chat-bot-demo\chat-bot-servic
 D:\code\Java\spring-ai-learning\spring-ai-demo\rag-chat-bot-demo\chat-bot-service\src\main\java\com\elyjah\chatbotservice\rag\DocumentLoader.java
 D:\code\Java\spring-ai-learning\spring-ai-demo\rag-chat-bot-demo\chat-bot-service\src\main\java\com\elyjah\chatbotservice\rag\KeywordEnricher.java
 D:\code\Java\spring-ai-learning\spring-ai-demo\rag-chat-bot-demo\chat-bot-service\src\main\java\com\elyjah\chatbotservice\repository\ChatHistoryRepository.java
+D:\code\Java\spring-ai-learning\spring-ai-demo\rag-chat-bot-demo\chat-bot-service\src\main\java\com\elyjah\chatbotservice\repository\JdbcChatHistoryRepository.java
 D:\code\Java\spring-ai-learning\spring-ai-demo\rag-chat-bot-demo\chat-bot-service\src\main\java\com\elyjah\chatbotservice\repository\MemoryChatHistoryRepository.java
 D:\code\Java\spring-ai-learning\spring-ai-demo\rag-chat-bot-demo\chat-bot-service\src\main\java\com\elyjah\chatbotservice\SpringChatBotApplication.java
